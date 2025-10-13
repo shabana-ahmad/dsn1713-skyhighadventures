@@ -1,0 +1,10 @@
+.hero {
+    background-image: url("../images/sky-diving-header.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff; 
+    height: 400px; 
+    display: flex;
+    align-items: center;
+  }
